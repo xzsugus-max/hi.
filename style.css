@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Khula:wght@700&display=swap');
+
+body {
+  margin: 0;
+  background: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.console-container {
+  font-family: 'Khula', sans-serif;
+  color: white;
+  font-size: clamp(1.5rem, 6vw, 3rem); /* ปรับตามหน้าจอ */
+  text-align: center;
+}
+
+.cursor {
+  margin-left: 5px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
